@@ -10,7 +10,6 @@ body{margin:0;background:#f7faff}
 #kapr p{max-width:740px}
 #kapr small{font:bold 12px/1.6 Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em;display:block;margin-bottom:12px}
 #kapr a{display:inline-block;color:inherit;font:bold 16px/1.4 Arial,sans-serif;text-decoration:underline;text-underline-offset:5px;padding:12px 0}
-#kapr a.ka-btn{background:#ffdc25;color:#10253f;border-radius:32px;text-decoration:none;padding:16px 24px;margin-top:20px}
 #kapr a:hover{opacity:.78}
 #kapr .ka-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:36px 7%;margin-top:36px}
 #kapr .ka-row,#kapr .ka-list a{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #10253f40;padding:13px 0;flex-wrap:wrap}
@@ -25,15 +24,28 @@ body{margin:0;background:#f7faff}
 #kapr .ka-topic b{color:#26537a;font-size:15px}
 #kapr .ka-verse{font:18px/1.65 Arial,sans-serif;margin:6px 0 24px}
 #kapr *{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
-#kapr .ka-band{background:#10253f;color:white;padding:32px 6%;text-align:center}
 #kapr .ka-band p{font-size:clamp(18px,2vw,26px);line-height:1.35;margin:12px auto;max-width:620px;text-wrap:balance}
-#kapr .ka-band small:first-child{color:#ffdc25}
-#kapr .ka-view{padding-top:0}
-#kapr .ka-view:before,#kapr .ka-banner{content:"";display:block;background:var(--ka-art) center center/cover no-repeat;background-color:#10253f}
-#kapr .ka-view:before{aspect-ratio:4/1;margin:0 -6.81% 18px}
-#kapr .ka-banner{aspect-ratio:2.75/1;margin:0}
-#kapr .ka-banner span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 #kapr .ka-list a:hover{background:#deebf6;opacity:1}
 #kapr .ka-topic small{border-left:4px solid #ffce00;padding-left:10px}
 #kapr .ka-home{scroll-margin-top:90px}
-@media(max-width:600px){#kapr .ka-banner,#kapr .ka-view:before{aspect-ratio:16/9}#kapr .ka-row{font-size:14px}}
+#kapr .ka-head{width:min(92%,1040px,115vh);margin:auto;padding-top:clamp(14px,3vw,36px)}
+#kapr .ka-banner{margin:0}
+#kapr .ka-banner img,#kapr .ka-view:before{
+  display:block;width:100%;height:auto;aspect-ratio:16/9;
+  border-radius:clamp(16px,2.4vw,32px)
+}
+#kapr .ka-view{padding-top:clamp(14px,3vw,36px)}
+#kapr .ka-view:before{content:"";background:var(--ka-art) center/contain no-repeat;margin-bottom:12px}
+#kapr .ka-head a.ka-btn{
+  display:flex;align-items:center;justify-content:space-between;
+  background:#ffdc25;color:#10253f;text-decoration:none;
+  border-radius:clamp(14px,1.8vw,24px);margin-top:clamp(10px,1.5vw,18px);
+  padding:clamp(14px,2vw,24px) clamp(16px,3vw,36px);
+  font:700 clamp(21px,3.4vw,40px)/1.15 Arial,sans-serif;letter-spacing:-.04em
+}
+#kapr .ka-btn span:last-child{font-size:1.28em;line-height:1}
+#kapr .ka-head a.ka-btn:hover{opacity:1;background:#ffce00}
+#kapr .ka-band{text-align:center;padding:36px 6% 0}
+#kapr .ka-band small{color:#275680}
+#kapr .ka-row b{white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:600px){#kapr .ka-row{font-size:14px;gap:4px}}
