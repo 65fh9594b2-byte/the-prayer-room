@@ -1,33 +1,708 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Prayer Room | King’s Alaska</title>
-<link rel="stylesheet" href="/style.css">
-</head>
-<body>
-<main id="kapr">
-<div class="ka-home" id="ka-room"><header class="ka-head">
-<h1 class="ka-banner"><img src="/prayer.webp" width="1920" height="1080" alt="Come Build the House of Prayer with King’s. The Prayer Room"></h1>
-<a class="ka-btn" href="/resources"><span>Prayer Resources</span><span aria-hidden="true">→</span></a>
-</header>
-<div class="ka-band"><small>King’s Alaska · Upstairs</small>
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>King’s Alaska | Prayer Room</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f8fb;color:#102641;font:16px/1.45 Arial,sans-serif}nav{position:sticky;top:0;background:#0f2036;display:flex;justify-content:center;gap:5px;padding:10px;z-index:3}button{border:none;background:transparent;color:white;padding:10px 16px;font:bold 14px Arial;border-radius:8px;cursor:pointer}button[aria-pressed=true]{background:#ffdf30;color:#112846}
+main{max-width:1140px;width:92%;margin:24px auto 64px}img{width:100%;display:block;border-radius:24px}header{margin-bottom:32px}h1,h2,h3,p{margin:0}h1{font-size:clamp(34px,5vw,62px);letter-spacing:-.06em;line-height:1.04}h2{font-size:30px;letter-spacing:-.04em}h3{font-size:19px;letter-spacing:-.025em;margin:20px 0 8px}p{margin:12px 0;color:#425a71}small{display:block;font:bold 12px Arial;text-transform:none;letter-spacing:.09em}header small{margin-top:14px}section>p{margin-bottom:24px}
+.list{display:grid;gap:12px}details{min-width:0}summary{display:flex;align-items:center;gap:18px;list-style:none;cursor:pointer;letter-spacing:-.035em;font-size:21px;line-height:1.16;padding:20px 0}summary::-webkit-details-marker{display:none}summary:after{content:'+';margin-left:auto;font:24px Arial}i{font:700 14px Arial;color:#42678a;letter-spacing:0}
+aside{margin-top:36px;padding:30px;border-radius:22px;background:#122a46;color:white}.ka-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px}.ka-row{display:flex;flex-wrap:wrap;gap:4px;justify-content:space-between;padding:10px 0;border-top:1px solid #ffffff35;font-size:15px}em{font-size:13px}aside small{color:#ffdf30;margin-bottom:10px}footer{margin-top:22px;background:#ffdf30;color:#102641;border-radius:16px;padding:22px}footer h3{margin:8px 0}footer small{color:inherit}article{padding:20px;line-height:1.6;font-size:17px;max-width:750px}.ka-topic{margin:22px 0;border-top:1px solid #bbc9d6;padding-top:22px}.ka-topic b{display:block;margin-top:16px}.ka-topic small{color:#42678a}dialog{border:none;border-radius:20px;width:min(94%,800px);padding:24px;color:#102641}dialog::backdrop{background:#071c37aa}dialog button{background:#112846;position:sticky;top:0;float:right}
+.a .list,.c .list{grid-template-columns:repeat(2,1fr)}:is(.a,.c) summary{flex-direction:column;align-items:start;justify-content:space-between;background:white;border:1px solid #d7e0ea;border-radius:18px;position:relative;padding:24px;height:100%;font-size:25px;gap:26px}:is(.a,.c) summary:after{position:absolute;right:20px;top:16px}:is(.a,.c) i{font-size:17px;border-bottom:4px solid #ffda17;padding-bottom:3px}
+.b{background:white}.b main,.d main{max-width:880px}.b .list{gap:0}.b summary{border-top:1px solid #c2cfdb;font-size:24px}.b i{background:#ffdf30;padding:6px 9px;border-radius:6px}
+.c header{display:grid;grid-template-columns:1.6fr 1fr;align-items:center;gap:4%}.c header div{font-size:clamp(22px,3vw,36px);font-weight:bold;letter-spacing:-.045em;line-height:1.12}.c header p{color:inherit}.c .columns{display:grid;grid-template-columns:1.9fr 1fr;gap:28px;align-items:start}.c aside{margin:0;padding:24px}.c .ka-grid{display:block}.c summary{font-size:21px;padding:18px}.c h1{font-size:48px}.c footer{font-size:14px}
+.d{background:#0c2038;color:white}.d details{background:#193553;border-radius:16px}.d summary{padding:20px}.d summary:after{content:'+'}.d details[open] summary:after{content:'−'}.d i,.d small,.d details[open] summary{color:#ffdf30}.d p{color:#d3e4f2}.d article{background:white;color:#102641;border-radius:14px;max-width:none}.d article p,.d article small{color:#375875}.d footer small{color:#102641}
+body:not(.c) header div{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px}header div>*{margin:0}body:not(.c) header small{margin:0}body:not(.d) summary:hover{background:#ffe454;color:#102641}
+@media(max-width:800px){.c header,.c .columns,.ka-grid{display:block}.c aside{margin-top:30px}.c header div{font-size:16px;line-height:1.4;letter-spacing:0}.c header p{margin-top:14px}.c h1{font-size:36px}aside{padding:20px}nav button{padding:10px 6px;font-size:12px}img{border-radius:16px}header{margin-bottom:22px}main{margin-top:15px}.b summary,.d summary{font-size:18px;gap:12px}.d summary{padding:16px}.c .list{grid-template-columns:1fr}.c summary{flex-direction:row;align-items:center;justify-content:start;gap:14px;font-size:18px}.c summary:after{position:static}.a summary{font-size:17px;padding:14px;gap:22px}.a summary:after{top:10px;right:12px}.a .list{gap:8px}article{padding:12px}dialog{padding:14px}}
 
-<p>“…For My house shall be called a house of prayer for all nations.”</p><small>Isaiah 56:7</small>
-</div>
-<section><h2>Times of Prayer</h2>
+body{overflow-wrap:anywhere} .a article,.a strong{min-width:0;max-width:100%}
+.a .list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.a .list details{display:contents}
+.a details::details-content{display:contents}.a details:not([open]) article{display:none}
+.a .list summary{height:auto;scroll-margin:12px;grid-row:var(--row);min-width:0}
+.a details[open] summary{background:#ffdf30;border-color:#ffdf30}
+.a details[open] summary:after{content:'−'}
+.a details[open] i{border-color:#102641}
+.a article{background:white;border:1px solid #d7e0ea;border-radius:18px;max-width:none;grid-column:1/-1;grid-row:calc(var(--row) + 1);padding:clamp(18px,4vw,46px)}
+article>*{max-width:680px;margin-left:auto;margin-right:auto}
+article>b{display:block;font-size:21px;letter-spacing:-.03em}
+article button{display:block;background:#102641}
+article small,header small,aside small{font-size:14px;letter-spacing:.02em}
+summary:focus-visible{outline:3px solid #386b9f;outline-offset:2px}
+
+.rows main{max-width:1040px}
+.rows aside{margin:0 0 36px;padding:clamp(16px,3vw,32px)}
+.rows aside small{margin-bottom:4px}
+.rows .list{display:block;border-top:1px solid #cad6df}
+.rows details{border-bottom:1px solid #cad6df}
+.rows summary{padding:19px 14px;scroll-margin:14px;gap:16px;font-size:clamp(17px,2vw,23px)}
+.rows summary i{border-bottom:3px solid #ffda17;padding-bottom:2px}
+.rows summary:after{content:"+";font-size:24px;flex:none}
+.rows details[open]{background:white;border-radius:14px}
+.rows details[open] summary{background:#ffdf30;border-radius:14px}
+.rows details[open] summary:after{content:"−"}
+.rows details[open] i{border-color:#102641}
+.rows article{margin:auto;padding:24px 16px}
+.rows article>b{display:block}
+.rows footer{margin-top:38px}
+@media(max-width:600px){.rows summary{gap:12px;padding:16px 10px}.rows .ka-row{font-size:14px;padding:7px 0}.rows h3{margin-top:14px}.rows header{margin-bottom:16px}.rows h2{font-size:26px}.rows aside{margin-bottom:26px}}
+
+.rows summary{position:relative;padding-right:48px;border-radius:14px;scroll-margin-top:16px}
+.rows summary::before,.rows summary::after,.rows details[open] summary::after{
+ content:"";position:absolute;right:16px;top:calc(50% - 1px);width:16px;height:2px;background:currentColor;border-radius:2px
+}
+.rows summary::after{transform:rotate(90deg)}
+.rows details[open] summary::after{transform:rotate(0)}
+@media(prefers-reduced-motion:no-preference){
+ .rows summary{transition:background-color .18s ease}
+ .rows summary::after{transition:transform .22s ease-out}
+ .rows details[open] article{animation:reveal .24s ease-out both}
+ @keyframes reveal{from{opacity:0;transform:translateY(-7px)}to{opacity:1;transform:none}}
+}
+
+.rows footer{background:#122a46;color:white;padding:clamp(20px,4vw,44px);border-radius:22px}
+footer h2{font-size:clamp(29px,4vw,44px);line-height:1.08;text-wrap:balance}
+.event-date{font-weight:700;font-size:clamp(22px,3vw,32px);letter-spacing:-.03em;color:#ffdf30;margin:8px 0 22px}
+.event-copy{color:#e1ebf5;line-height:1.6;max-width:76ch}
+.extra{border-top:1px solid #ffffff40;padding-top:24px;margin-top:26px}
+.rows .extra h3{font-size:22px;line-height:1.2;margin:0 0 6px}
+.extra b{display:block;font-size:17px;line-height:1.45;margin-top:2px}
+.exception{color:#c6d7e9;font-size:15px;margin-top:10px}
+</style>
+<body class=rows>
+<main><header><img alt="The Prayer Room" src="prayer.webp"><div><p>“…For My house shall be called a house of prayer for all nations.”</p><small>Isaiah 56:7</small></div></header>
+<aside><small>King’s Alaska · Upstairs</small><h2>Times of Prayer</h2>
 <div class="ka-grid"><div><h3>Early Morning Prayer</h3>
 <div class="ka-row">Monday–Friday <b>6:30 am – 7:30 am</b></div>
 <div class="ka-row">Saturday <b>7:00 am – 7:30 am</b></div>
 <div class="ka-row">Sunday <b>8:00 am – 8:30 am</b></div></div>
 <div><h3>Friday Night Prayer</h3><div class="ka-row"><b>6:00 pm</b> Worship & the Word</div><div class="ka-row"><b>7:00 pm</b> Worship & Intercession</div><div class="ka-row"><b>8:00 pm</b> Worship & the Word</div><div class="ka-row"><b>9:00 pm</b> Worship & Intercession</div>
-<em style="font-size:14px">Schedule subject to change for King’s events.</em></div></div></section>
-<!-- January 2027 event -->
-<div class="ka-green"><section><small>Special Events · January 4–24, 2027</small>
-<h2>21 Days of Prayer &amp; Fasting</h2><p>Every year, King’s Alaska begins the new year with 21 Days of Prayer & Fasting, a time to humble ourselves, set aside distractions, and seek the Lord for the year ahead. As we fast, we cultivate a greater hunger for His presence, grow in intimacy with Him, and align our hearts with His purposes. </p><p>Some choose to fast one meal a day, while others fast more as the Lord leads. As we unite in prayer and fasting, we position ourselves to hear His voice, align with His purposes, and believe for His power, breakthrough, and direction in the year ahead. </p>
-<h3>Additional Corporate Prayer</h3><b>January 4–24, 2027 · Monday–Friday · 12:00 pm – 1:00 pm</b><br>Except Martin Luther King Jr. Day</section></div>
+<em style="font-size:14px">Schedule subject to change for King’s events.</em></div></div></aside><section><h1>Prayer Resources</h1><p style="max-width:76ch;line-height:1.6"><em style="font-size:inherit">These resources are here to help guide your time of prayer and help you pray with purpose. God's Word is the foundation of powerful, effective prayer, so we've included Scriptures and prayer prompts to help you get started.  Choose a prayer focus below and allow the Holy Spirit to lead you. You don't have to pray through every topic or follow a particular order. Spend time in God's Word and pray as He directs.</em></p><div class=list><details name="guides" style="--row:1"><summary><i>01</i><strong>Vision of King’s Alaska</strong></summary><article>
+<b>
+</b>
+<p>These prayer prompts and Scriptures are here to help guide your time of prayer, not limit it. Use them as a starting point, explore God’s Word in the Bible translation you prefer, and allow the Holy Spirit to lead you as you pray.</p>
+<div class="ka-topic">
+<small>01</small>
+<h3>The Vision: 23/250 by 2030<br>2,300 Congregations · 250,000 Disciples</h3>
+<small>Vision & Multiplication</small>
+<p>Pray for the fulfillment of the vision God has given for King's Cathedral and Chapels around the world: 2,300 congregations and 250,000 disciples by 2030. Ask the Lord to help us do our part here at King's Alaska to raise up leaders, establish healthy congregations, and multiply disciples who are firmly rooted in Christ and committed to reaching others.</p>
+<b>Habakkuk 2:2–3 (KJV)</b>
+<div class="ka-verse">“And the LORD answered me, and said, Write the vision, and make it plain upon tables, that he may run that readeth it. For the vision is yet for an appointed time, but at the end it shall speak, and not lie: though it tarry, wait for it; because it will surely come, it will not tarry.”</div>
+<b>Isaiah 54:2–3 (KJV)</b>
+<div class="ka-verse">“Enlarge the place of thy tent, and let them stretch forth the curtains of thine habitations: spare not, lengthen thy cords, and strengthen thy stakes; For thou shalt break forth on the right hand and on the left; and thy seed shall inherit the Gentiles, and make the desolate cities to be inhabited.”</div>
+<b>Matthew 28:19–20 (KJV)</b>
+<div class="ka-verse">“Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost: Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen.”</div>
 </div>
-</main>
-</body>
-</html>
+<div class="ka-topic">
+<small>02</small>
+<h3>Reaching 10% of the Mat-Su Valley<br>12,000 People Reached & Discipled</h3>
+<small>Salvation & the Lost</small>
+<p>Pray for a great harvest of souls throughout the Mat-Su Valley. Ask the Lord to open doors for the Gospel, draw people to salvation, and raise up believers who will boldly share the love of Jesus. Pray that those who come to Christ will become established disciples and that every community in the Valley will be impacted by His presence.</p>
+<b>Matthew 9:37–38 (KJV)</b>
+<div class="ka-verse">“Then saith he unto his disciples, The harvest truly is plenteous, but the labourers are few; Pray ye therefore the Lord of the harvest, that he will send forth labourers into his harvest.”</div>
+<b>Romans 10:13–15 (KJV)</b>
+<div class="ka-verse">“For whosoever shall call upon the name of the Lord shall be saved. How then shall they call on him in whom they have not believed? and how shall they believe in him of whom they have not heard? and how shall they hear without a preacher? And how shall they preach, except they be sent? as it is written, How beautiful are the feet of them that preach the gospel of peace, and bring glad tidings of good things!”</div>
+<b>Acts 2:47 (KJV)</b>
+<div class="ka-verse">“Praising God, and having favour with all the people. And the Lord added to the church daily such as should be saved.”</div>
+</div>
+<div class="ka-topic">
+<small>03</small>
+<h3>300 Life Groups<br>Relationships · Discipleship · Community</h3>
+<small>Discipleship & Spiritual Growth</small>
+<p>Pray for the growth and multiplication of 300 healthy Life Groups where people experience genuine Christian community, grow in God's Word, and become established in their faith. Ask the Lord to raise up faithful leaders and cultivate relationships marked by love, encouragement, accountability, and spiritual maturity. Pray that every person finds a place to belong, grow, and become a disciple who makes disciples.</p>
+<b>Ephesians 4:15–16 (KJV)</b>
+<div class="ka-verse">“But speaking the truth in love, may grow up into him in all things, which is the head, even Christ: From whom the whole body fitly joined together and compacted by that which every joint supplieth, according to the effectual working in the measure of every part, maketh increase of the body unto the edifying of itself in love.”</div>
+<b>Hebrews 10:24–25 (KJV)</b>
+<div class="ka-verse">“And let us consider one another to provoke unto love and to good works: Not forsaking the assembling of ourselves together, as the manner of some is; but exhorting one another: and so much the more, as ye see the day approaching.”</div>
+<b>2 Peter 3:18 (KJV)</b>
+<div class="ka-verse">“But grow in grace, and in the knowledge of our Lord and Saviour Jesus Christ. To him be glory both now and for ever. Amen.”</div>
+</div>
+<div class="ka-topic">
+<small>04</small>
+<h3>200 Teams<br>Purpose · Serving · Connection</h3>
+<small>Serving & God-Given Purpose</small>
+<p>Pray for 200 thriving Teams at King's Alaska, where people discover their God-given gifts, find meaningful opportunities to serve, and become connected in the body of Christ. Ask the Lord to raise up willing and faithful servants, equip leaders, and cultivate a culture where every person understands that they have a valuable part to play in building His Kingdom.</p>
+<b>1 Peter 4:10–11 (KJV)</b>
+<div class="ka-verse">“As every man hath received the gift, even so minister the same one to another, as good stewards of the manifold grace of God. If any man speak, let him speak as the oracles of God; if any man minister, let him do it as of the ability which God giveth: that God in all things may be glorified through Jesus Christ, to whom be praise and dominion for ever and ever. Amen.”</div>
+<b>Ephesians 2:10 (KJV)</b>
+<div class="ka-verse">“For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.”</div>
+<b>Colossians 3:23–24 (KJV)</b>
+<div class="ka-verse">“And whatsoever ye do, do it heartily, as to the Lord, and not unto men; Knowing that of the Lord ye shall receive the reward of the inheritance: for ye serve the Lord Christ.”</div>
+</div>
+<p style="color:#626766;font-size:14px">Scripture quotations are from the King James Version (KJV), public domain.</p>
+<button onclick="const d=this.closest('details');d.open=false;d.querySelector('summary').focus();d.querySelector('summary').scrollIntoView({block:'center'})">Close Guide</button></article></details><details name="guides" style="--row:1"><summary><i>02</i><strong>Salvation & the Lost</strong></summary><article>
+<b>A Harvest of Souls. That All May Know Jesus </b>
+<p>These prayer prompts and Scriptures are here to help guide your time of prayer, not limit it. Use them as a starting point, explore God’s Word in the Bible translation you prefer, and allow the Holy Spirit to lead you as you pray.</p>
+<div class="ka-topic">
+<small>01</small>
+<h3>Pray for a heart that burns with compassion for those who are lost.</h3>
+<b>Matthew 9:36–38 (KJV)</b>
+<div class="ka-verse">“But when he saw the multitudes, he was moved with compassion on them, because they fainted, and were scattered abroad, as sheep having no shepherd. Then saith he unto his disciples, The harvest truly is plenteous, but the labourers are few; Pray ye therefore the Lord of the harvest, that he will send forth labourers into his harvest.”</div>
+</div>
+<div class="ka-topic">
+<small>02</small>
+<h3>Pray for obedience to the Great Commission and fruitful discipleship among all nations.</h3>
+<b>Matthew 28:19–20 (KJV)</b>
+<div class="ka-verse">“Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost: Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen.”</div>
+</div>
+<div class="ka-topic">
+<small>03</small>
+<h3>Pray for the empowerment of the Holy Spirit to be bold witnesses for Jesus.</h3>
+<b>Acts 1:8 (KJV)</b>
+<div class="ka-verse">“But ye shall receive power, after that the Holy Ghost is come upon you: and ye shall be witnesses unto me both in Jerusalem, and in all Judaea, and in Samaria, and unto the uttermost part of the earth.”</div>
+</div>
+<div class="ka-topic">
+<small>04</small>
+<h3>Pray for boldness to proclaim the Gospel and for signs and wonders to confirm His Word.</h3>
+<b>Acts 4:29–31 (KJV)</b>
+<div class="ka-verse">“And now, Lord, behold their threatenings: and grant unto thy servants, that with all boldness they may speak thy word, By stretching forth thine hand to heal; and that signs and wonders may be done by the name of thy holy child Jesus. And when they had prayed, the place was shaken where they were assembled together; and they were all filled with the Holy Ghost, and they spake the word of God with boldness.”</div>
+</div>
+<div class="ka-topic">
+<small>05</small>
+<h3>Pray for a revelation of the power of the Gospel and an unashamed witness.</h3>
+<b>Romans 1:16 (KJV)</b>
+<div class="ka-verse">“For I am not ashamed of the gospel of Christ: for it is the power of God unto salvation to every one that believeth; to the Jew first, and also to the Greek.”</div>
+</div>
+<div class="ka-topic">
+<small>06</small>
+<h3>Pray for open doors to share the Gospel and clarity in proclaiming the mystery of Christ.</h3>
+<b>Colossians 4:3–4 (KJV)</b>
+<div class="ka-verse">“Withal praying also for us, that God would open unto us a door of utterance, to speak the mystery of Christ, for which I am also in bonds: That I may make it manifest, as I ought to speak.”</div>
+</div>
+<div class="ka-topic">
+<small>07</small>
+<h3>Pray for the salvation of family members, friends, neighbors, and those who have not yet believed.</h3>
+<b>Romans 10:13–15 (KJV)</b>
+<div class="ka-verse">“For whosoever shall call upon the name of the Lord shall be saved. How then shall they call on him in whom they have not believed? and how shall they believe in him of whom they have not heard? and how shall they hear without a preacher? And how shall they preach, except they be sent? as it is written, How beautiful are the feet of them that preach the gospel of peace, and bring glad tidings of good things!”</div>
+</div>
+<div class="ka-topic">
+<small>08</small>
+<h3>Pray for the spiritual blindness of unbelievers to be broken so they can see the light of the Gospel.</h3>
+<b>2 Corinthians 4:3–6 (KJV)</b>
+<div class="ka-verse">“But if our gospel be hid, it is hid to them that are lost: In whom the god of this world hath blinded the minds of them which believe not, lest the light of the glorious gospel of Christ, who is the image of God, should shine unto them. For we preach not ourselves, but Christ Jesus the Lord; and ourselves your servants for Jesus' sake. For God, who commanded the light to shine out of darkness, hath shined in our hearts, to give the light of the knowledge of the glory of God in the face of Jesus Christ.”</div>
+</div>
+<div class="ka-topic">
+<small>09</small>
+<h3>Pray for all people to come to salvation and to know the truth, as God desires.</h3>
+<b>1 Timothy 2:1–4 (KJV)</b>
+<div class="ka-verse">“I exhort therefore, that, first of all, supplications, prayers, intercessions, and giving of thanks, be made for all men; For kings, and for all that are in authority; that we may lead a quiet and peaceable life in all godliness and honesty. For this is good and acceptable in the sight of God our Saviour; Who will have all men to be saved, and to come unto the knowledge of the truth.”</div>
+</div>
+<div class="ka-topic">
+<small>10</small>
+<h3>Pray for the salvation of the lost, that hearts would turn to the Lord and none would perish.</h3>
+<b>2 Peter 3:9 (KJV)</b>
+<div class="ka-verse">“The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance.”</div>
+</div>
+<p style="color:#626766;font-size:14px">Scripture quotations are from the King James Version (KJV), public domain.</p>
+<button onclick="const d=this.closest('details');d.open=false;d.querySelector('summary').focus();d.querySelector('summary').scrollIntoView({block:'center'})">Close Guide</button></article></details><details name="guides" style="--row:3"><summary><i>03</i><strong>Personal Revival & Intimacy with God</strong></summary><article>
+<b>Draw Near to God. A Heart Fully Surrendered to Him </b>
+<p>These prayer prompts and Scriptures are here to help guide your time of prayer, not limit it. Use them as a starting point, explore God’s Word in the Bible translation you prefer, and allow the Holy Spirit to lead you as you pray.</p>
+<div class="ka-topic">
+<small>01</small>
+<h3>Pray for a fresh encounter with the Lord and a renewed commitment to love Him above all else.</h3>
+<b>Psalm 27:8 (KJV)</b>
+<div class="ka-verse">“When thou saidst, Seek ye my face; my heart said unto thee, Thy face, Lord, will I seek.”</div>
+</div>
+<div class="ka-topic">
+<small>02</small>
+<h3>Pray for a deeper hunger and thirst for the presence of God.</h3>
+<b>Psalm 42:1–2 (KJV)</b>
+<div class="ka-verse">“As the [deer] panteth after the water brooks, so panteth my soul after thee, O God. My soul thirsteth for God, for the living God: when shall I come and appear before God?”</div>
+</div>
+<div class="ka-topic">
+<small>03</small>
+<h3>Pray for a renewed desire to dwell in the presence of the Lord.</h3>
+<b>Psalm 27:4 (KJV)</b>
+<div class="ka-verse">“One thing have I desired of the LORD, that will I seek after; that I may dwell in the house of the LORD all the days of my life, to behold the beauty of the LORD, and to enquire in his temple.”</div>
+</div>
+<div class="ka-topic">
+<small>04</small>
+<h3>Pray for a clean heart, a renewed spirit, and the restoration of the joy of salvation.</h3>
+<b>Psalm 51:10–12 (KJV)</b>
+<div class="ka-verse">“Create in me a clean heart, O God; and renew a right spirit within me. Cast me not away from thy presence; and take not thy holy spirit from me. Restore unto me the joy of thy salvation; and uphold me with thy free spirit.”</div>
+</div>
+<div class="ka-topic">
+<small>05</small>
+<h3>Pray for a greater desire to seek the Lord with your whole heart.</h3>
+<b>Jeremiah 29:12–13 (KJV)</b>
+<div class="ka-verse">“Then shall ye call upon me, and ye shall go and pray unto me, and I will hearken unto you. And ye shall seek me, and find me, when ye shall search for me with all your heart.”</div>
+</div>
+<div class="ka-topic">
+<small>06</small>
+<h3>Pray for intimacy with God through abiding in Christ and His Word.</h3>
+<b>John 15:4–5 (KJV)</b>
+<div class="ka-verse">“Abide in me, and I in you. As the branch cannot bear fruit of itself, except it abide in the vine; no more can ye, except ye abide in me. I am the vine, ye are the branches: He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing.”</div>
+</div>
+<div class="ka-topic">
+<small>07</small>
+<h3>Pray for a life of continual prayer and fellowship with the Lord.</h3>
+<b>1 Thessalonians 5:16–18 (KJV)</b>
+<div class="ka-verse">“Rejoice evermore. Pray without ceasing. In every thing give thanks: for this is the will of God in Christ Jesus concerning you.”</div>
+</div>
+<div class="ka-topic">
+<small>08</small>
+<h3>Pray for a heart that continually seeks God's face and desires His presence.</h3>
+<b>Psalm 63:1–4 (KJV)</b>
+<div class="ka-verse">“O God, thou art my God; early will I seek thee: my soul thirsteth for thee, my flesh longeth for thee in a dry and thirsty land, where no water is; To see thy power and thy glory, so as I have seen thee in the sanctuary. Because thy lovingkindness is better than life, my lips shall praise thee. Thus will I bless thee while I live: I will lift up my hands in thy name.”</div>
+</div>
+<div class="ka-topic">
+<small>09</small>
+<h3>Pray for humility, repentance, and a willingness to draw near to God.</h3>
+<b>James 4:7–8 (KJV)</b>
+<div class="ka-verse">“Submit yourselves therefore to God. Resist the devil, and he will flee from you. Draw nigh to God, and he will draw nigh to you. Cleanse your hands, ye sinners; and purify your hearts, ye double minded.”</div>
+</div>
+<div class="ka-topic">
+<small>10</small>
+<h3>Pray for personal and corporate repentance and a fresh outpouring of God's presence.</h3>
+<b>2 Chronicles 7:14 (KJV)</b>
+<div class="ka-verse">“If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land.”</div>
+</div>
+<p style="color:#626766;font-size:14px">Scripture quotations are from the King James Version (KJV), public domain.</p>
+<button onclick="const d=this.closest('details');d.open=false;d.querySelector('summary').focus();d.querySelector('summary').scrollIntoView({block:'center'})">Close Guide</button></article></details><details name="guides" style="--row:3"><summary><i>04</i><strong>Families, Marriages & Children</strong></summary><article>
+<b>Godly Families and Generational Discipleship </b>
+<p>These prayer prompts and Scriptures are here to help guide your time of prayer, not limit it. Use them as a starting point, explore God’s Word in the Bible translation you prefer, and allow the Holy Spirit to lead you as you pray.</p>
+<div class="ka-topic">
+<small>01</small>
+<h3>Pray for husbands and wives to walk in sacrificial love and honor.</h3>
+<b>Ephesians 5:22 & 25 (KJV)</b>
+<div class="ka-verse">“Wives, submit yourselves unto your own husbands, as unto the Lord… Husbands, love your wives, even as Christ also loved the church, and gave himself for it;”</div>
+</div>
+<div class="ka-topic">
+<small>02</small>
+<h3>Pray for the Lord to be the foundation and builder of every family.</h3>
+<b>Psalm 127:1–3 (KJV)</b>
+<div class="ka-verse">“Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh but in vain. It is vain for you to rise up early, to sit up late, to eat the bread of sorrows: for so he giveth his beloved sleep. Lo, children are an heritage of the LORD: and the fruit of the womb is his reward.”</div>
+</div>
+<div class="ka-topic">
+<small>03</small>
+<h3>Pray for every household to serve the Lord and establish a godly home.</h3>
+<b>Joshua 24:15 (KJV)</b>
+<div class="ka-verse">“…choose you this day whom ye will serve… but as for me and my house, we will serve the LORD.”</div>
+</div>
+<div class="ka-topic">
+<small>04</small>
+<h3>Pray for every family to flourish spiritually, walk in the way of the Lord, and experience His abundant goodness.</h3>
+<b>Jeremiah 32:39 (KJV)</b>
+<div class="ka-verse">“And I will give them one heart, and one way, that they may fear me for ever, for the good of them, and of their children after them:”</div>
+</div>
+<div class="ka-topic">
+<small>05</small>
+<h3>Pray for children to be grounded in godly wisdom and the instruction of the Lord.</h3>
+<b>Proverbs 22:6 (KJV)</b>
+<div class="ka-verse">“Train up a child in the way he should go: and when he is old, he will not depart from it.”</div>
+</div>
+<div class="ka-topic">
+<small>06</small>
+<h3>Pray for parents to teach their children to love God and follow His Word.</h3>
+<b>Deuteronomy 6:5–7 (KJV)</b>
+<div class="ka-verse">“And thou shalt love the LORD thy God with all thine heart, and with all thy soul, and with all thy might. And these words, which I command thee this day, shall be in thine heart: And thou shalt teach them diligently unto thy children, and shalt talk of them when thou sittest in thine house, and when thou walkest by the way, and when thou liest down, and when thou risest up.”</div>
+</div>
+<div class="ka-topic">
+<small>07</small>
+<h3>Pray for families to walk in the fear and blessing of the Lord.</h3>
+<b>Psalm 128:1–4 (KJV)</b>
+<div class="ka-verse">“Blessed is every one that feareth the LORD; that walketh in his ways. For thou shalt eat the labour of thine hands: happy shalt thou be, and it shall be well with thee. Thy wife shall be as a fruitful vine by the sides of thine house: thy children like olive plants round about thy table. Behold, that thus shall the man be blessed that feareth the LORD.”</div>
+</div>
+<div class="ka-topic">
+<small>08</small>
+<h3>Pray for restoration between parents and children and healing across generations.</h3>
+<b>Malachi 4:6 (KJV)</b>
+<div class="ka-verse">“And he shall turn the heart of the fathers to the children, and the heart of the children to their fathers…”</div>
+</div>
+<div class="ka-topic">
+<small>09</small>
+<h3>Pray for families to experience the joy of children and the blessing of grandchildren.</h3>
+<b>Proverbs 17:6 (KJV)</b>
+<div class="ka-verse">“Children's children are the crown of old men; and the glory of children are their fathers.”</div>
+</div>
+<div class="ka-topic">
+<small>10</small>
+<h3>Pray for each generation to keep the Lord’s covenant and obey His commands.</h3>
+<b>Psalm 103:17–18 (KJV)</b>
+<div class="ka-verse">“But the mercy of the LORD is from everlasting to everlasting upon them that fear him, and his righteousness unto children's children; To such as keep his covenant, and to those that remember his commandments to do them.”</div>
+</div>
+<p style="color:#626766;font-size:14px">Scripture quotations are from the King James Version (KJV), public domain.</p>
+<button onclick="const d=this.closest('details');d.open=false;d.querySelector('summary').focus();d.querySelector('summary').scrollIntoView({block:'center'})">Close Guide</button></article></details><details name="guides" style="--row:5"><summary><i>05</i><strong>Education, Teachers & Students</strong></summary><article>
+<b>A Generation Set Apart. Walking in Truth and Purpose </b>
+<p>These prayer prompts and Scriptures are here to help guide your time of prayer, not limit it. Use them as a starting point, explore God’s Word in the Bible translation you prefer, and allow the Holy Spirit to lead you as you pray.</p>
+<div class="ka-topic">
+<small>01</small>
+<h3>Pray for schools and communities to be places of peace, safety, and righteousness.</h3>
+<b>Jeremiah 29:7 (KJV)</b>
+<div class="ka-verse">“And seek the peace of the city whither I have caused you to be carried away captives, and pray unto the LORD for it: for in the peace thereof shall ye have peace.”</div>
+</div>
+<div class="ka-topic">
+<small>02</small>
+<h3>Pray for the light of Christ to shine in all spheres of education through believers of every age.</h3>
+<b>Matthew 5:14–16 (KJV)</b>
+<div class="ka-verse">“Ye are the light of the world. A city that is set on an hill cannot be hid. Neither do men light a candle, and put it under a bushel, but on a candlestick; and it giveth light unto all that are in the house. Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.”</div>
+</div>
+<div class="ka-topic">
+<small>03</small>
+<h3>Pray for teachers to be filled with wisdom and understanding.</h3>
+<b>James 1:5 (KJV)</b>
+<div class="ka-verse">“If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.”</div>
+</div>
+<div class="ka-topic">
+<small>04</small>
+<h3>Pray for schools and students to be protected from evil and established in God's truth.</h3>
+<b>John 17:15–17 (KJV)</b>
+<div class="ka-verse">“I pray not that thou shouldest take them out of the world, but that thou shouldest keep them from the evil. They are not of the world, even as I am not of the world. Sanctify them through thy truth: thy word is truth.”</div>
+</div>
+<div class="ka-topic">
+<small>05</small>
+<h3>Pray for a generation of young people who are distinguished by wisdom and an excellent spirit.</h3>
+<b>Daniel 6:3 (KJV)</b>
+<div class="ka-verse">“Then this Daniel was preferred above the presidents and princes, because an excellent spirit was in him; and the king thought to set him over the whole realm.”</div>
+</div>
+<div class="ka-topic">
+<small>06</small>
+<h3>Pray for the upcoming generation to be taught by the Lord and for their communities to be established in peace.</h3>
+<b>Isaiah 54:13 (KJV)</b>
+<div class="ka-verse">“And all thy children shall be taught of the LORD; and great shall be the peace of thy children.”</div>
+</div>
+<div class="ka-topic">
+<small>07</small>
+<h3>Pray for the community and schools to teach the next generation to know the mighty works of God and declare His truth.</h3>
+<b>Psalm 78:4–7 (KJV)</b>
+<div class="ka-verse">“We will not hide them from their children, shewing to the generation to come the praises of the LORD, and his strength, and his wonderful works that he hath done. For he established a testimony in Jacob, and appointed a law in Israel, which he commanded our fathers, that they should make them known to their children: That the generation to come might know them, even the children which should be born; who should arise and declare them to their children: That they might set their hope in God, and not forget the works of God, but keep his commandments.”</div>
+</div>
+<div class="ka-topic">
+<small>08</small>
+<h3>Pray for students to know the Lord and grow in wisdom, knowledge, discernment, and understanding.</h3>
+<b>Proverbs 2:1–6 (KJV)</b>
+<div class="ka-verse">“My son, if thou wilt receive my words, and hide my commandments with thee; So that thou incline thine ear unto wisdom, and apply thine heart to understanding; Yea, if thou criest after knowledge, and liftest up thy voice for understanding; If thou seekest her as silver, and searchest for her as for hid treasures; Then shalt thou understand the fear of the LORD, and find the knowledge of God. For the LORD giveth wisdom: out of his mouth cometh knowledge and understanding.”</div>
+</div>
+<div class="ka-topic">
+<small>09</small>
+<h3>Pray for students and young believers to be bold, godly examples in speech, conduct, love, faith, and purity.</h3>
+<b>1 Timothy 4:12 (KJV)</b>
+<div class="ka-verse">“Let no man despise thy youth; but be thou an example of the believers, in word, in conversation, in charity, in spirit, in faith, in purity.”</div>
+</div>
+<div class="ka-topic">
+<small>10</small>
+<h3>Pray for God to raise up people who seek justice, love mercy, and walk humbly.</h3>
+<b>Micah 6:8 (KJV)</b>
+<div class="ka-verse">“He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?”</div>
+</div>
+<p style="color:#626766;font-size:14px">Scripture quotations are from the King James Version (KJV), public domain.</p>
+<button onclick="const d=this.closest('details');d.open=false;d.querySelector('summary').focus();d.querySelector('summary').scrollIntoView({block:'center'})">Close Guide</button></article></details><details name="guides" style="--row:5"><summary><i>06</i><strong>Healing, Miracles & Breakthrough</strong></summary><article>
+<b>Jesus Paid It All. Nothing Is Impossible with God </b>
+<p>These prayer prompts and Scriptures are here to help guide your time of prayer, not limit it. Use them as a starting point, explore God’s Word in the Bible translation you prefer, and allow the Holy Spirit to lead you as you pray.</p>
+<div class="ka-topic">
+<small>01</small>
+<h3>Pray for faith to believe God for the impossible and supernatural breakthrough.</h3>
+<b>Jeremiah 32:17 (KJV)</b>
+<div class="ka-verse">“Ah Lord GOD! behold, thou hast made the heaven and the earth by thy great power and stretched out arm, and there is nothing too hard for thee:”</div>
+</div>
+<div class="ka-topic">
+<small>02</small>
+<h3>Pray for the Holy Spirit to give us fresh insight into the Gospel, the good news of Jesus Christ.</h3>
+<b>Luke 4:18 (KJV)</b>
+<div class="ka-verse">“The Spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised,”</div>
+</div>
+<div class="ka-topic">
+<small>03</small>
+<h3>Declare the finished work of Jesus over sin, sickness, and every form of bondage.</h3>
+<b>1 Peter 2:24 (KJV)</b>
+<div class="ka-verse">“Who his own self bare our sins in his own body on the tree, that we, being dead to sins, should live unto righteousness: by whose stripes ye were healed.”</div>
+</div>
+<div class="ka-topic">
+<small>04</small>
+<h3>Pray for fresh faith and the release of His promises as you remember and thank the Lord for all His benefits.</h3>
+<b>Psalm 103:2–5 (KJV)</b>
+<div class="ka-verse">“Bless the LORD, O my soul, and forget not all his benefits: Who forgiveth all thine iniquities; who healeth all thy diseases; Who redeemeth thy life from destruction; who crowneth thee with lovingkindness and tender mercies; Who satisfieth thy mouth with good things; so that thy youth is renewed like the eagle's.”</div>
+</div>
+<div class="ka-topic">
+<small>05</small>
+<h3>Pray for the Spirit of Understanding and for discipline to persevere in reading and declaring His covenant promises unto fulfillment.</h3>
+<b>Proverbs 4:20 (KJV)</b>
+<div class="ka-verse">“My son, attend to my words; incline thine ear unto my sayings. Let them not depart from thine eyes; keep them in the midst of thine heart. For they are life unto those that find them, and health to all their flesh.”</div>
+</div>
+<div class="ka-topic">
+<small>06</small>
+<h3>Pray and declare that signs and wonders will follow believers through the name of Jesus.</h3>
+<b>Mark 16:17–18 (KJV)</b>
+<div class="ka-verse">“And these signs shall follow them that believe; In my name shall they cast out devils; they shall speak with new tongues; They shall take up serpents; and if they drink any deadly thing, it shall not hurt them; they shall lay hands on the sick, and they shall recover.”</div>
+</div>
+<div class="ka-topic">
+<small>07</small>
+<h3>Pray for boldness to proclaim God's Word and for His healing power to be demonstrated through signs and wonders.</h3>
+<b>Acts 4:29–30 (KJV)</b>
+<div class="ka-verse">“And now, Lord, behold their threatenings: and grant unto thy servants, that with all boldness they may speak thy word, By stretching forth thine hand to heal; and that signs and wonders may be done by the name of thy holy child Jesus.”</div>
+</div>
+<div class="ka-topic">
+<small>08</small>
+<h3>Command all weariness and discouragement to be broken. Ask the Lord to renew your strength.</h3>
+<b>Isaiah 40:29–31 (KJV)</b>
+<div class="ka-verse">“He giveth power to the faint; and to them that have no might he increaseth strength. Even the youths shall faint and be weary, and the young men shall utterly fall: But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.”</div>
+</div>
+<div class="ka-topic">
+<small>09</small>
+<h3>Pray for God to restore what has been lost and declare renewal to broken places.</h3>
+<b>Joel 2:25–26 (KJV)</b>
+<div class="ka-verse">“And I will restore to you the years that the locust hath eaten, the cankerworm, and the caterpiller, and the palmerworm, my great army which I sent among you. And ye shall eat in plenty, and be satisfied, and praise the name of the LORD your God, that hath dealt wondrously with you: and my people shall never be ashamed.”</div>
+</div>
+<div class="ka-topic">
+<small>10</small>
+<h3>Pray with authority, exercising the keys of the Kingdom through faith and agreement with God's will.</h3>
+<b>Matthew 16:19 (KJV)</b>
+<div class="ka-verse">“And I will give unto thee the keys of the kingdom of heaven: and whatsoever thou shalt bind on earth shall be bound in heaven: and whatsoever thou shalt loose on earth shall be loosed in heaven.”</div>
+</div>
+<p style="color:#626766;font-size:14px">Scripture quotations are from the King James Version (KJV), public domain.</p>
+<button onclick="const d=this.closest('details');d.open=false;d.querySelector('summary').focus();d.querySelector('summary').scrollIntoView({block:'center'})">Close Guide</button></article></details><details name="guides" style="--row:7"><summary><i>07</i><strong>Government, Leaders & Our Nation</strong></summary><article>
+<b>Righteousness Exalts a Nation. Let Your Kingdom Come </b>
+<p>These prayer prompts and Scriptures are here to help guide your time of prayer, not limit it. Use them as a starting point, explore God’s Word in the Bible translation you prefer, and allow the Holy Spirit to lead you as you pray.</p>
+<div class="ka-topic">
+<small>01</small>
+<h3>Pray for God's Kingdom to come and His will to be done throughout our nation.</h3>
+<b>Matthew 6:9–10 (KJV)</b>
+<div class="ka-verse">“After this manner therefore pray ye: Our Father which art in heaven, Hallowed be thy name. Thy kingdom come. Thy will be done in earth, as it is in heaven.”</div>
+</div>
+<div class="ka-topic">
+<small>02</small>
+<h3>Pray for revival and repentance throughout our nation, beginning with God's people.</h3>
+<b>2 Chronicles 7:14 (KJV)</b>
+<div class="ka-verse">“If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land.”</div>
+</div>
+<div class="ka-topic">
+<small>03</small>
+<h3>Pray for all people, especially those in authority, and for a peaceful and godly nation.</h3>
+<b>1 Timothy 2:1–4 (KJV)</b>
+<div class="ka-verse">“I exhort therefore, that, first of all, supplications, prayers, intercessions, and giving of thanks, be made for all men; For kings, and for all that are in authority; that we may lead a quiet and peaceable life in all godliness and honesty. For this is good and acceptable in the sight of God our Saviour; Who will have all men to be saved, and to come unto the knowledge of the truth.”</div>
+</div>
+<div class="ka-topic">
+<small>04</small>
+<h3>Pray for righteousness, integrity, and godly leadership in our nation.</h3>
+<b>Proverbs 14:34 (KJV)</b>
+<div class="ka-verse">“Righteousness exalteth a nation: but sin is a reproach to any people.”</div>
+</div>
+<div class="ka-topic">
+<small>05</small>
+<h3>Pray for those in authority to govern with wisdom, justice, and discernment.</h3>
+<b>Proverbs 21:1 (KJV)</b>
+<div class="ka-verse">“The king's heart is in the hand of the LORD, as the rivers of water: he turneth it whithersoever he will.”</div>
+</div>
+<div class="ka-topic">
+<small>06</small>
+<h3>Pray for leaders to have wisdom from God and for their decisions to honor Him.</h3>
+<b>James 1:5 (KJV)</b>
+<div class="ka-verse">“If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.”</div>
+</div>
+<div class="ka-topic">
+<small>07</small>
+<h3>Pray for justice, mercy, and humility to guide those who lead our communities and nation.</h3>
+<b>Micah 6:8 (KJV)</b>
+<div class="ka-verse">“He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?”</div>
+</div>
+<div class="ka-topic">
+<small>08</small>
+<h3>Pray for leaders to be surrounded by wise, righteous, and trustworthy counsel.</h3>
+<b>Proverbs 11:14 (KJV)</b>
+<div class="ka-verse">“Where no counsel is, the people fall: but in the multitude of counsellors there is safety.”</div>
+</div>
+<div class="ka-topic">
+<small>09</small>
+<h3>Pray for God to raise up leaders who will defend the vulnerable and judge righteously.</h3>
+<b>Psalm 82:3–4 (KJV)</b>
+<div class="ka-verse">“Defend the poor and fatherless: do justice to the afflicted and needy. Deliver the poor and needy: rid them out of the hand of the wicked.”</div>
+</div>
+<div class="ka-topic">
+<small>10</small>
+<h3>Pray for God's protection over our nation and for His purposes to prevail.</h3>
+<b>Psalm 33:10–12 (KJV)</b>
+<div class="ka-verse">“The LORD bringeth the counsel of the heathen to nought: he maketh the devices of the people of none effect. The counsel of the LORD standeth for ever, the thoughts of his heart to all generations. Blessed is the nation whose God is the LORD; and the people whom he hath chosen for his own inheritance.”</div>
+</div>
+<p style="color:#626766;font-size:14px">Scripture quotations are from the King James Version (KJV), public domain.</p>
+<button onclick="const d=this.closest('details');d.open=false;d.querySelector('summary').focus();d.querySelector('summary').scrollIntoView({block:'center'})">Close Guide</button></article></details><details name="guides" style="--row:7"><summary><i>08</i><strong>Israel & the Nations</strong></summary><article>
+<b>The Gospel to Every Nation. God's Purposes in the Earth </b>
+<p>These prayer prompts and Scriptures are here to help guide your time of prayer, not limit it. Use them as a starting point, explore God’s Word in the Bible translation you prefer, and allow the Holy Spirit to lead you as you pray.</p>
+<div class="ka-topic">
+<small>01</small>
+<h3>Pray for the peace of Jerusalem and for God's purposes to be fulfilled in Israel.</h3>
+<b>Psalm 122:6–9 (KJV)</b>
+<div class="ka-verse">“Pray for the peace of Jerusalem: they shall prosper that love thee. Peace be within thy walls, and prosperity within thy palaces. For my brethren and companions' sakes, I will now say, Peace be within thee. Because of the house of the LORD our God I will seek thy good.”</div>
+</div>
+<div class="ka-topic">
+<small>02</small>
+<h3>Pray for the salvation of Israel and for the Jewish people to recognize Jesus as Messiah.</h3>
+<b>Romans 10:1 (KJV)</b>
+<div class="ka-verse">“Brethren, my heart's desire and prayer to God for Israel is, that they might be saved.”</div>
+</div>
+<div class="ka-topic">
+<small>03</small>
+<h3>Pray for the fulfillment of God's promises and purposes concerning Israel.</h3>
+<b>Romans 11:25–27 (KJV)</b>
+<div class="ka-verse">“For I would not, brethren, that ye should be ignorant of this mystery, lest ye should be wise in your own conceits; that blindness in part is happened to Israel, until the fulness of the Gentiles be come in. And so all Israel shall be saved: as it is written, There shall come out of Zion the Deliverer, and shall turn away ungodliness from Jacob: For this is my covenant unto them, when I shall take away their sins.”</div>
+</div>
+<div class="ka-topic">
+<small>04</small>
+<h3>Pray for the peace and comfort of Jerusalem and for those who labor in prayer for God's purposes there.</h3>
+<b>Isaiah 62:6–7 (KJV)</b>
+<div class="ka-verse">“I have set watchmen upon thy walls, O Jerusalem, which shall never hold their peace day nor night: ye that make mention of the LORD, keep not silence, And give him no rest, till he establish, and till he make Jerusalem a praise in the earth.”</div>
+</div>
+<div class="ka-topic">
+<small>05</small>
+<h3>Pray for the Lord to raise up messengers to carry His salvation to the ends of the earth.</h3>
+<b>Isaiah 49:6 (KJV)</b>
+<div class="ka-verse">“And he said, It is a light thing that thou shouldest be my servant to raise up the tribes of Jacob, and to restore the preserved of Israel: I will also give thee for a light to the Gentiles, that thou mayest be my salvation unto the end of the earth.”</div>
+</div>
+<div class="ka-topic">
+<small>06</small>
+<h3>Pray for the Lord to give the nations to Jesus and establish His reign throughout the earth.</h3>
+<b>Psalm 2:8 (KJV)</b>
+<div class="ka-verse">“Ask of me, and I shall give thee the heathen for thine inheritance, and the uttermost parts of the earth for thy possession.”</div>
+</div>
+<div class="ka-topic">
+<small>07</small>
+<h3>Pray for missionaries, evangelists, and Gospel workers who serve among the nations.</h3>
+<b>Romans 10:14–15 (KJV)</b>
+<div class="ka-verse">“How then shall they call on him in whom they have not believed? and how shall they believe in him of whom they have not heard? and how shall they hear without a preacher? And how shall they preach, except they be sent? as it is written, How beautiful are the feet of them that preach the gospel of peace, and bring glad tidings of good things!”</div>
+</div>
+<div class="ka-topic">
+<small>08</small>
+<h3>Pray for the blessing of God to be made known among every nation and people.</h3>
+<b>Psalm 67:1–4 (KJV)</b>
+<div class="ka-verse">“God be merciful unto us, and bless us; and cause his face to shine upon us; Selah. That thy way may be known upon earth, thy saving health among all nations. Let the people praise thee, O God; let all the people praise thee. O let the nations be glad and sing for joy: for thou shalt judge the people righteously, and govern the nations upon earth. Selah.”</div>
+</div>
+<div class="ka-topic">
+<small>09</small>
+<h3>Pray for the Gospel to reach every people group and for the nations to come to Jesus.</h3>
+<b>Matthew 24:14 (KJV)</b>
+<div class="ka-verse">“And this gospel of the kingdom shall be preached in all the world for a witness unto all nations; and then shall the end come.”</div>
+</div>
+<div class="ka-topic">
+<small>10</small>
+<h3>Pray for the people of every nation, tribe, and tongue to be well represented in worship at the throne of God.</h3>
+<b>Revelation 7:9–10 (KJV)</b>
+<div class="ka-verse">“After this I beheld, and, lo, a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues, stood before the throne, and before the Lamb, clothed with white robes, and palms in their hands; And cried with a loud voice, saying, Salvation to our God which sitteth upon the throne, and unto the Lamb.”</div>
+</div>
+<p style="color:#626766;font-size:14px">Scripture quotations are from the King James Version (KJV), public domain.</p>
+<button onclick="const d=this.closest('details');d.open=false;d.querySelector('summary').focus();d.querySelector('summary').scrollIntoView({block:'center'})">Close Guide</button></article></details><details name="guides" style="--row:9"><summary><i>09</i><strong>Revival & Spiritual Awakening</strong></summary><article>
+<b>Revive Us Again. Let Your Glory Fill the Earth </b>
+<p>These prayer prompts and Scriptures are here to help guide your time of prayer, not limit it. Use them as a starting point, explore God’s Word in the Bible translation you prefer, and allow the Holy Spirit to lead you as you pray.</p>
+<div class="ka-topic">
+<small>01</small>
+<h3>Pray for the Lord to awaken hearts and bring salvation to many.</h3>
+<b>Psalm 80:18–19 (KJV)</b>
+<div class="ka-verse">“So will not we go back from thee: quicken us, and we will call upon thy name. Turn us again, O LORD God of hosts, cause thy face to shine; and we shall be saved.”</div>
+</div>
+<div class="ka-topic">
+<small>02</small>
+<h3>Pray for God to revive His people and restore their joy in Him.</h3>
+<b>Psalm 85:6–7 (KJV)</b>
+<div class="ka-verse">“Wilt thou not revive us again: that thy people may rejoice in thee? Shew us thy mercy, O LORD, and grant us thy salvation.”</div>
+</div>
+<div class="ka-topic">
+<small>03</small>
+<h3>Pray for the Holy Spirit to breathe life into spiritually dry places.</h3>
+<b>Ezekiel 37:4–5 (KJV)</b>
+<div class="ka-verse">“Again he said unto me, Prophesy upon these bones, and say unto them, O ye dry bones, hear the word of the LORD. Thus saith the Lord GOD unto these bones; Behold, I will cause breath to enter into you, and ye shall live:”</div>
+</div>
+<div class="ka-topic">
+<small>04</small>
+<h3>Pray for every generation to seek God with wholehearted devotion.</h3>
+<b>Psalm 24:3–6 (KJV)</b>
+<div class="ka-verse">“Who shall ascend into the hill of the LORD? or who shall stand in his holy place? He that hath clean hands, and a pure heart; who hath not lifted up his soul unto vanity, nor sworn deceitfully. He shall receive the blessing from the LORD, and righteousness from the God of his salvation. This is the generation of them that seek him, that seek thy face, O Jacob. Selah.”</div>
+</div>
+<div class="ka-topic">
+<small>05</small>
+<h3>Pray for a fresh outpouring of the Holy Spirit upon all generations.</h3>
+<b>Acts 2:17–18 (KJV)</b>
+<div class="ka-verse">“And it shall come to pass in the last days, saith God, I will pour out of my Spirit upon all flesh: and your sons and your daughters shall prophesy, and your young men shall see visions, and your old men shall dream dreams: And on my servants and on my handmaidens I will pour out in those days of my Spirit; and they shall prophesy:”</div>
+</div>
+<div class="ka-topic">
+<small>06</small>
+<h3>Pray for believers to be filled with the Holy Spirit and empowered to speak God's Word boldly.</h3>
+<b>Acts 4:31 (KJV)</b>
+<div class="ka-verse">“And when they had prayed, the place was shaken where they were assembled together; and they were all filled with the Holy Ghost, and they spake the word of God with boldness.”</div>
+</div>
+<div class="ka-topic">
+<small>07</small>
+<h3>Pray for the Church to demonstrate the supernatural power of God, not merely human wisdom.</h3>
+<b>1 Corinthians 2:4–5 (KJV)</b>
+<div class="ka-verse">“And my speech and my preaching was not with enticing words of man's wisdom, but in demonstration of the Spirit and of power: That your faith should not stand in the wisdom of men, but in the power of God.”</div>
+</div>
+<div class="ka-topic">
+<small>08</small>
+<h3>Pray for the glory of God to fill His house and His presence to be unmistakably known in every nation.</h3>
+<b>Haggai 2:7 (KJV)</b>
+<div class="ka-verse">“And I will shake all nations, and the desire of all nations shall come: and I will fill this house with glory, saith the LORD of hosts.”</div>
+</div>
+<div class="ka-topic">
+<small>09</small>
+<h3>Pray for the knowledge of the glory of the Lord to be revealed throughout the earth.</h3>
+<b>Habakkuk 2:14 (KJV)</b>
+<div class="ka-verse">“For the earth shall be filled with the knowledge of the glory of the LORD, as the waters cover the sea.”</div>
+</div>
+<div class="ka-topic">
+<small>10</small>
+<h3>Pray for the Church to live in holiness, purity, and readiness as we look for the return of Christ.</h3>
+<b>2 Peter 3:13–14 (KJV)</b>
+<div class="ka-verse">“Nevertheless we, according to his promise, look for new heavens and a new earth, wherein dwelleth righteousness. Wherefore, beloved, seeing that ye look for such things, be diligent that ye may be found of him in peace, without spot, and blameless.”</div>
+</div>
+<p style="color:#626766;font-size:14px">Scripture quotations are from the King James Version (KJV), public domain.</p>
+<button onclick="const d=this.closest('details');d.open=false;d.querySelector('summary').focus();d.querySelector('summary').scrollIntoView({block:'center'})">Close Guide</button></article></details><details name="guides" style="--row:9"><summary><i>10</i><strong>The House of Prayer & Intercession</strong></summary><article>
+<b>Keep the Fire Burning. Let Prayer Rise Day and Night </b>
+<p>These prayer prompts and Scriptures are here to help guide your time of prayer, not limit it. Use them as a starting point, explore God’s Word in the Bible translation you prefer, and allow the Holy Spirit to lead you as you pray.</p>
+<div class="ka-topic">
+<small>01</small>
+<h3>Pray for King's to become a 24/7 house of prayer and worship unto the Lord.</h3>
+<b>Leviticus 6:12–13 (KJV)</b>
+<div class="ka-verse">“And the fire upon the altar shall be burning in it; it shall not be put out: and the priest shall burn wood on it every morning, and lay the burnt offering in order upon it; and he shall burn thereon the fat of the peace offerings. The fire shall ever be burning upon the altar; it shall never go out.”</div>
+</div>
+<div class="ka-topic">
+<small>02</small>
+<h3>Pray for King's to become a house of prayer for all people and nations.</h3>
+<b>Isaiah 56:7 (KJV)</b>
+<div class="ka-verse">“Even them will I bring to my holy mountain, and make them joyful in my house of prayer: their burnt offerings and their sacrifices shall be accepted upon mine altar; for mine house shall be called an house of prayer for all people.”</div>
+</div>
+<div class="ka-topic">
+<small>03</small>
+<h3>Pray for a continual devotion to prayer, worship, fellowship, and the Word.</h3>
+<b>Acts 2:42 (KJV)</b>
+<div class="ka-verse">“And they continued stedfastly in the apostles' doctrine and fellowship, and in breaking of bread, and in prayers.”</div>
+</div>
+<div class="ka-topic">
+<small>04</small>
+<h3>Pray for the church to be filled with people who pray without ceasing.</h3>
+<b>1 Thessalonians 5:17 (KJV)</b>
+<div class="ka-verse">“Pray without ceasing.”</div>
+</div>
+<div class="ka-topic">
+<small>05</small>
+<h3>Pray for unity in worship and agreement in prayer throughout the church.</h3>
+<b>Matthew 18:19–20 (KJV)</b>
+<div class="ka-verse">“Again I say unto you, That if two of you shall agree on earth as touching any thing that they shall ask, it shall be done for them of my Father which is in heaven. For where two or three are gathered together in my name, there am I in the midst of them.”</div>
+</div>
+<div class="ka-topic">
+<small>06</small>
+<h3>Pray for the Lord to raise up faithful watchmen and intercessors who will not grow weary.</h3>
+<b>Isaiah 62:6–7 (KJV)</b>
+<div class="ka-verse">“I have set watchmen upon thy walls, O Jerusalem, which shall never hold their peace day nor night: ye that make mention of the LORD, keep not silence, And give him no rest, till he establish, and till he make Jerusalem a praise in the earth.”</div>
+</div>
+<div class="ka-topic">
+<small>07</small>
+<h3>Pray for the church to approach God's throne with confidence and receive His grace and mercy.</h3>
+<b>Hebrews 4:16 (KJV)</b>
+<div class="ka-verse">“Let us therefore come boldly unto the throne of grace, that we may obtain mercy, and find grace to help in time of need.”</div>
+</div>
+<div class="ka-topic">
+<small>08</small>
+<h3>Pray for the Word of God to dwell richly in the church and shape its worship.</h3>
+<b>Colossians 3:16 (KJV)</b>
+<div class="ka-verse">“Let the word of Christ dwell in you richly in all wisdom; teaching and admonishing one another in psalms and hymns and spiritual songs, singing with grace in your hearts to the Lord.”</div>
+</div>
+<div class="ka-topic">
+<small>09</small>
+<h3>Pray for a spirit of grace and supplication to be poured out upon God's people.</h3>
+<b>Zechariah 12:10 (KJV)</b>
+<div class="ka-verse">“And I will pour upon the house of David, and upon the inhabitants of Jerusalem, the spirit of grace and of supplications: and they shall look upon me whom they have pierced, and they shall mourn for him, as one mourneth for his only son, and shall be in bitterness for him, as one that is in bitterness for his firstborn.”</div>
+</div>
+<div class="ka-topic">
+<small>10</small>
+<h3>Pray for God's people to be strengthened in the inner man and filled with the fullness of God.</h3>
+<b>Ephesians 3:16–19 (KJV)</b>
+<div class="ka-verse">“That he would grant you, according to the riches of his glory, to be strengthened with might by his Spirit in the inner man; That Christ may dwell in your hearts by faith; that ye, being rooted and grounded in love, May be able to comprehend with all saints what is the breadth, and length, and depth, and height; And to know the love of Christ, which passeth knowledge, that ye might be filled with all the fulness of God.”</div>
+</div>
+<p style="color:#626766;font-size:14px">Scripture quotations are from the King James Version (KJV), public domain.</p>
+<button onclick="const d=this.closest('details');d.open=false;d.querySelector('summary').focus();d.querySelector('summary').scrollIntoView({block:'center'})">Close Guide</button></article></details></div></section><footer><h2>21 Days of Prayer &amp; Fasting</h2><div class="event-date">January 4–24, 2027</div><div class="event-copy">Every year, King’s Alaska begins the new year with 21 Days of Prayer &amp; Fasting, a time to humble ourselves, set aside distractions, and seek the Lord for the year ahead. As we fast, we cultivate a greater hunger for His presence, grow in intimacy with Him, and align our hearts with His purposes.<br><br>Some choose to fast one meal a day, while others fast more as the Lord leads. As we unite in prayer and fasting, we position ourselves to hear His voice, align with His purposes, and believe for His power, breakthrough, and direction in the year ahead.</div><div class="extra"><div><h3>Additional Corporate Prayer</h3>Monday–Friday</div><b>12:00 pm – 1:00 pm</b></div><div class="exception">No midday prayer on Monday, January 18 (Martin Luther King Jr. Day).</div></footer></main>
+<script>document.querySelectorAll("details").forEach(d=>d.addEventListener("toggle",()=>{if(!d.open)return;
+const title=d.querySelector("summary"),box=title.getBoundingClientRect();
+if(box.top<0||box.bottom>innerHeight-240)title.scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth"})}))</script>
